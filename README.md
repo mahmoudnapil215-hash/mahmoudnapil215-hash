@@ -1,16 +1,26 @@
-## Hi there 👋
+# Mahmoud Nabil
 
-<!--
-**mahmoudnapil215-hash/mahmoudnapil215-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software engineer · Founder of MN TEC · Developer of WESAL**
 
-Here are some ideas to get you started:
+I build web systems and Android apps from Egypt. I care most about software that works for people who are usually left out of it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## WESAL · وصال
+
+A communication app for deaf, hard-of-hearing and non-speaking people: tap a picture card and the app speaks the sentence out loud. Works offline, in Arabic and English, no ads and no tracking.
+
+- App site: https://wesal-aac.web.app
+- Download for Android: https://www.androidhit.de/en/app/wesal-com-mntec-wesal
+
+## MN TEC
+
+Digital marketing and web development studio for websites, web systems and ads.
+
+- https://mn-tec.pages.dev
+
+## Tools I work with
+
+JavaScript · HTML/CSS · Kotlin · Firebase · Cloudflare Pages · GitHub
+
+## Contact
+
+- Website: https://mn-tec.pages.dev
