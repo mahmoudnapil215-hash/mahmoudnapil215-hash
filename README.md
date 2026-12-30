@@ -1,6 +1,8 @@
-# Mahmoud Nabil
+# Mahmoud Nabil · محمود نبيل
 
 **Software engineer · Founder of MN TEC · Developer of WESAL**
+
+أنا محمود نبيل، مهندس برمجيات ومؤسس MN TEC في مصر. أبني أنظمة ويب وتطبيقات أندرويد.
 
 I build web systems and Android apps from Egypt. I care most about software that works for people who are usually left out of it.
 
@@ -24,3 +26,4 @@ JavaScript · HTML/CSS · Kotlin · Firebase · Cloudflare Pages · GitHub
 ## Contact
 
 - Website: https://mn-tec.pages.dev
+- About me: https://mn-tec.pages.dev/mahmoud-nabil/
